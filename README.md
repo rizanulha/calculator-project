@@ -55,7 +55,7 @@ java -cp out org.example.fundamental.kalkulator
 | 100, 50 | +       | 150                   | 150          |
 | -10, 5  | +       | -5                    | -5           |
 
-![Hasil kalkulator](screenshots/hasil-1.png)
+![Hasil kalkulator](screenshots/hasil.png)
 
 ## Author
 Rizanul Hidayat Aditiyas - Peserta Quality Assurance Bootcamp
