@@ -23,7 +23,7 @@ calculator-project/
 │   ├── kalkulator.java
 │   └── basekalkulator.java
 ├── screenshots/
-│   └── hasil-1.png
+│   └── hasil.png
 ├── .gitignore
 └── README.md
 ```
