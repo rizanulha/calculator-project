@@ -1,0 +1,20 @@
+# Credential dan konfigurasi sensitif
+.env
+.env.*
+*.key
+*.pem
+secrets.*
+credentials.*
+
+# Build dan IDE
+out/
+build/
+*.class
+.idea/
+*.iml
+.vscode/
+
+# Sistem dan log
+.DS_Store
+Thumbs.db
+*.log
